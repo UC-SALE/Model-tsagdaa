@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<title>Video Site</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #111;
+    color: white;
+    text-align: center;
+    padding-top: 50px;
+}
+
+#videoBox {
+    display: none;
+    margin-top: 20px;
+}
+
+input {
+    padding: 10px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h2>🔐 Видео үзэх нэвтрэх код оруул</h2>
+
+<input type="text" id="code" placeholder="Код оруул...">
+<button onclick="checkCode()">Нэвтрэх</button>
+
+<div id="videoBox">
+    <h3>🎬 Видео тоглуулагч</h3>
+
+    <video width="700" controls>
+        <source src="movie.mp4" type="video/mp4">
+        Таны browser дэмжихгүй байна.
+    </video>
+
+</div>
+
+<script>
+function checkCode() {
+    let input = document.getElementById("code").value;
+
+    if (input === "aj5fc7") {
+        document.getElementById("videoBox").style.display = "block";
+        alert("Амжилттай нэвтэрлээ!");
+    } else {
+        alert("Буруу код!");
+    }
+}
+</script>
+
+</body>
+</html>
